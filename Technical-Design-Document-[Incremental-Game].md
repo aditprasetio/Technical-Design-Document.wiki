@@ -1,4 +1,4 @@
-#  **Technical Design Document** [Incremental Game]
+
 
 
 # 1. Introduction
