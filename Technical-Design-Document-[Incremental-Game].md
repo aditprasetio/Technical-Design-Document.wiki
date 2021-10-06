@@ -98,32 +98,30 @@ Dalam game ini akan dua tipe penyimpanan di mana data dapat tersimpan ke dalam l
 [class diagram](https://drive.google.com/file/d/1wUTF1EoIVg32k_vYhHSJP2wl9wy_6_dG/view?usp=sharing)
 
 ## 4.2 Activity Diagram
-content
+[Activity Diagram](https://drive.google.com/file/d/1TWyXgmf61bNPSZQGSs72RlbVx6G7KYoP/view?usp=sharing)
 
 # 5. Administrative Data
 content
 
-## 5.1Server
-content
-
-## 5.2 Database
-content
-
-## 5.3 Other
-content
+## 5.1 Firebase
+| Item | Value | Note |
+|------|-------|-----|
+| Project ID|dilo---incremental-game-8e5ef |Project ID firebase |
+|Email |aditprasetio16@gmail.com |Email for firebase |
+|Firebase Storage | gs://dilo---incremental-game-8e5ef.appspot.com|Database storage URL path |
+|Package Name | com.dilo.incrementalgame | Android package|
 
 # 6. Reusable Codes
-Dokumentasikan seluruh reusable code dalam project bila ada.
 
-## 6.1Modul A
-content
+
+## 6.1 Firebase 
 
 ### 6.1.1 Description
-Modul ini digunakan untuk mengimplementasikan dsb
-Modul ini terdiri dari class bernama 
+Modul yang digunakan untuk could save dan analitycs pada unity yang menggunakan firebase.
+Modul ini terdiri dari class bernama AnalyticsManager.cs, dan UserDataManager.cs
 
 ### 6.1.2How to Use 
-content
+ class UserDataManager saling terhubung dengan class AnalyticsManager untuk menganalisis setiap 
+perubahan yang dilakukan
 
 # 7. Other Notes
-Notes lain yang perlu dicatat dalam project yang ada.
