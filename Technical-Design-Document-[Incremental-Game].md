@@ -8,58 +8,91 @@ Incremental Game merupakan game kasual yang bertujuan untuk mengumpulkan koin se
 Incremental Game ditunjukan untuk para pemain game kasual yang menyukai game super simple karna dalam game ini player hanya perlu melakukan clik atau tap secepat mungkin.
 
 ## 1.2Project Scope
-content
+* Auto-collect system
+* Unlock resources & upgrade resources
+* Achievement
+* Local storage & cloud storage
 
 # 2. Technical Overview
-content
+Dalam Poin kedua ini membahas mengenai technical yang digunakan dalam pengembangan game ini.
 
 ## 2.1Target System Requirements
-content
+* RAM: 512MB
+* Platform/OS: Android 4.1 API level 16
 
 ## 2.2Tools Used
-content
+| User | Tool | Use |
+|------|-------|-----|
+| Programmer|  Unity| Version 2018.3.3f1| 
+| Programmer| Java SDK|jdk.1.8.0_241 |
+|Programmer |Android SDK |API level 29 |
 
 ## 2.3Engines & Middleware
-content
+Dalam Pembuatan game ini mengguakan Unity 2D game engine.
 
 ## 2.4File Format
-content
+|  |  |  |
+|------|-------|-----|
+| Assets|  .png| Gambar dalam game|
+|Code script | 	.cs| script dalam game| 
 
 ## 2.5Technical Code
-content
+|  |  |  
+|------|-------|
+| Platform | Android Mobile|
+| Programming language |	C# |
 
-### 2.5.1Technical specification
-content
 
 # 3. Technical Feature
-content
 
-## 3.1Fitur A
-Penjelasan fitur dan problem yang dihadapi, dan solusinya
 
-### 3.1.1 Solution 1  
-content
-
-### 3.1.2 Solution 2
-content
-
-### 3.1.3 Selected Implementation
-Solusi yang dipilih dan alasannya
-
-## 3.2Fitur B
-Penjelasan fitur dan problem yang dihadapi, dan solusinya
+## 3.1 Collecting Gold
+Dalam game ini, pemain bertujuan mengumpulkan koin sebanyak mungkin.
 
 ### 3.1.1 Solution 1  
-content
+Dalam game object akan terdapat script untuk menghasilkan gold secara otomatis dalam setiap detiknya.
 
 ### 3.1.2 Solution 2
-content
+Terdapat script yang akan menambahkan gold jika pemain melakukan tap atau click pada object yang disediakan pada layar.
 
 ### 3.1.3 Selected Implementation
-Solusi yang dipilih dan alasannya
+Dengan menggunakan kedua cara tersebut untuk melakukan collecting gold. Pemain dapat melakukan incremental Tap untuk menambah jumlah gold yang dimiliki dikarenakan hasil dari Auto-Collect jauh lebih rendah dibandingkan dengan nncremental tap.
+
+## 3.2 Upgrade and Unlock Resources
+Dalam game ini pemain dapat melakukan upgrade resources untuk menambah jumlah pendaatan gold yang dihasilkan tiap detiknya.
+
+### 3.2.1 Upgrade Resources 
+Dalam game object akan terdapat script untuk dapat menambahkan jumlah gold.
+
+### 3.2.2 Unlock Resources
+Dalam game object akan terdapat script untuk dapat menambahkan jumlah gold apabila resources baru telah terbuka.
+
+### 3.2.3 Selected Implementation
+Dengan menggunakan kedua cara tersebut untuk meningkat jumlah gold yang bisa didapatkan oleh pemain.
+
+## 3.3 Achievement System
+Reward yang pemain akan dapatkan  pada saat pemain telah mendapatkan Achievement.
+
+### 3.3.1  Achievement Unlock
+Menampilkan  pop-up message pada UI sebagai tanda bahwa player telah mendapatkan Achievement.
+
+### 3.3.2 Selected Implementation
+Untuk achievement system akan menggunakan UI sebagai medianya.
+
+## 3.4 Save System
+Proses data permainan pemain akan disimpan selama pemai memainkannya.
+
+### 3.4.1 Local Storage
+Membuat script yang dapat menyimpan data pemain ke dalam perangkat pemain
+
+### 3.4.2 Cloud Storage
+Membuat script yang dapat menyimpan data pemain dan terhubung dengan cloud storage firebase.
+
+### 3.4.3 Selected Implementation
+Dalam game ini akan dua tipe penyimpanan di mana data dapat tersimpan ke dalam local storage dan juga akan tersimpan ke dalam cloud storage firebase.
 
 # 4Technical Design
-content
+
 
 ## 4.1 Class Diagram
 content
