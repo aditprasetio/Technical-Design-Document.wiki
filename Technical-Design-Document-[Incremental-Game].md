@@ -95,7 +95,7 @@ Dalam game ini akan dua tipe penyimpanan di mana data dapat tersimpan ke dalam l
 
 
 ## 4.1 Class Diagram
-content
+[class diagram](https://drive.google.com/file/d/1wUTF1EoIVg32k_vYhHSJP2wl9wy_6_dG/view?usp=sharing)
 
 ## 4.2 Activity Diagram
 content
