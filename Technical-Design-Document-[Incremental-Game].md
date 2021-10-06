@@ -2,10 +2,10 @@
 
 
 # 1. Introduction
-content
+Incremental Game merupakan game kasual yang bertujuan untuk mengumpulkan koin sebanyak mungkin, game ini dimainkan dengan cara melakukan click atau tap tap secepat mungkin pada objek yang disediakan. Dalam game ini terdapat fitur upgrade resource yang bertujuan untuk memperbesar jumlah koin yang didapatkannya. Dalam game ini terdapat dua jenis penyimpanan, yang pertama penyimpanan local dalam perangakat tersebut. yang kedua penyimpanan yang memanfaatkan cloud dari firebase. 
 
 ## 1.1Purpose & Objective
-content
+Incremental Game ditunjukan untuk para pemain game kasual yang menyukai game super simple karna dalam game ini player hanya perlu melakukan clik atau tap secepat mungkin.
 
 ## 1.2Project Scope
 content
